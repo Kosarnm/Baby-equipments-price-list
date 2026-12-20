@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 11:53",
+  "updated": "2026-12-20 11:56",
   "checked": 20,
   "ok": 19,
   "items": [
@@ -441,6 +441,12 @@
           "price": 15499.0,
           "shop": "Kjøpbarnevogn",
           "product": "Bugaboo Fox 5 Renew - fra 15 499 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 15499.0,
+          "shop": "Kjøpbarnevogn",
+          "product": "Bugaboo Fox 5 Renew - fra 15 499 kr"
         }
       ]
     },
@@ -861,6 +867,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 1999.0,
+          "shop": "Mimmis",
+          "product": "Easygrow Fnugg Vognpose - fra 1 999 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 1999.0,
           "shop": "Mimmis",
           "product": "Easygrow Fnugg Vognpose - fra 1 999 kr"
@@ -1290,6 +1302,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 1866.0,
+          "shop": "Boozt.com",
+          "product": "Ergobaby Omni Breeze - fra 1 866 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 1866.0,
           "shop": "Boozt.com",
           "product": "Ergobaby Omni Breeze - fra 1 866 kr"
@@ -1780,6 +1798,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Stokke Sleepi Mini V3 laken, flowerecru"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Stokke Sleepi Mini V3 laken, flowerecru"
         }
       ]
     },
@@ -2205,6 +2229,12 @@
           "price": 200.0,
           "shop": "Mimmis",
           "product": "Ergobaby Swaddler Sheep - fra 200 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 200.0,
+          "shop": "Mimmis",
+          "product": "Ergobaby Swaddler Sheep - fra 200 kr"
         }
       ]
     },
@@ -2610,6 +2640,12 @@
           "price": 699.0,
           "shop": "easygrowofnorway.com",
           "product": "Easygrow Swaddle Baby Bag 0–6 Months – Safe & Soothing Sleep"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 699.0,
+          "shop": "easygrowofnorway.com",
+          "product": "Easygrow Swaddle Baby Bag 0–6 Months – Safe & Soothing Sleep"
         }
       ]
     },
@@ -3006,6 +3042,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 4575.0,
+          "shop": "Philips",
+          "product": "Philips Premium Tilkoblet Baby Monitor SCD973/26 - fra 4 575 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 4575.0,
           "shop": "Philips",
           "product": "Philips Premium Tilkoblet Baby Monitor SCD973/26 - fra 4 575 kr"
@@ -3408,6 +3450,12 @@
           "price": 1532.0,
           "shop": "CS MEGASTORE",
           "product": "Philips Avent Baby Monitor SCD643/26 - fra 1 532 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 1532.0,
+          "shop": "",
+          "product": "Philips Avent Baby Monitor SCD643/26 - fra 1 532 kr"
         }
       ]
     },
@@ -3801,6 +3849,12 @@
           "price": 1099.0,
           "shop": "Mimmis",
           "product": "Leander Matty Stellematte 50x70 - fra 1 099 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 1099.0,
+          "shop": "Mimmis",
+          "product": "Leander Matty Stellematte 50x70 - fra 1 099 kr"
         }
       ]
     },
@@ -4188,6 +4242,12 @@
           "price": 199.0,
           "shop": "Mimmis",
           "product": "Leander Topper  - fra 199 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 199.0,
+          "shop": "Mimmis",
+          "product": "Leander Topper  - fra 199 kr"
         }
       ]
     },
@@ -4536,6 +4596,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 171.0,
+          "shop": "Boozt.com",
+          "product": "Done By Deer Vikbar Stellematte - fra 171 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 171.0,
           "shop": "Boozt.com",
           "product": "Done By Deer Vikbar Stellematte - fra 171 kr"
@@ -4930,6 +4996,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Bleiebøtte, white"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Bleiebøtte, white"
         }
       ]
     },
@@ -5248,6 +5320,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 119.0,
+          "shop": "farmasiet.no",
+          "product": "Dr. Greve Pharma Baby Sinksalve, 50 ml"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 119.0,
           "shop": "farmasiet.no",
           "product": "Dr. Greve Pharma Baby Sinksalve, 50 ml"
@@ -5632,6 +5710,12 @@
           "price": 399.0,
           "shop": "",
           "product": "Stokke Flexi Bath - fra 399 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 399.0,
+          "shop": "",
+          "product": "Stokke Flexi Bath - fra 399 kr"
         }
       ]
     },
@@ -6010,6 +6094,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 259.0,
+          "shop": "Lilleprinsen",
+          "product": "Stokke Flexi Bath Newborn Support - fra 259 kr"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 259.0,
           "shop": "Lilleprinsen",
           "product": "Stokke Flexi Bath Newborn Support - fra 259 kr"
@@ -6416,6 +6506,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Trimmy elektrisk negleklipper, sagegreen"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Trimmy elektrisk negleklipper, sagegreen"
         }
       ]
     },
@@ -6813,6 +6909,12 @@
           "price": 329.0,
           "shop": "jollyroom.no",
           "product": "Philips Avent SCF430/01 Brystpumpe Manuell"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 329.0,
+          "shop": "jollyroom.no",
+          "product": "Philips Avent SCF430/01 Brystpumpe Manuell"
         }
       ]
     },
@@ -7182,6 +7284,12 @@
           "price": 2199.0,
           "shop": "philips.no",
           "product": "Avent Hands-free Enkel elektrisk brystpumpe"
+        },
+        {
+          "date": "2026-12-20 11:56",
+          "price": 2199.0,
+          "shop": "philips.no",
+          "product": "Avent Hands-free Enkel elektrisk brystpumpe"
         }
       ]
     },
@@ -7508,6 +7616,12 @@
         },
         {
           "date": "2026-12-19 11:53",
+          "price": 699.0,
+          "shop": "lysterapi.no",
+          "product": "Lysro™ Ammelampe"
+        },
+        {
+          "date": "2026-12-20 11:56",
           "price": 699.0,
           "shop": "lysterapi.no",
           "product": "Lysro™ Ammelampe"
