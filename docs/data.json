@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22 13:49",
+  "updated": "2026-12-23 13:29",
   "checked": 20,
-  "ok": 19,
+  "ok": 7,
   "items": [
     {
       "category": "Transport",
@@ -14,7 +14,7 @@
       "target": null,
       "bought": false,
       "notes": "Biggest purchase - Black Week is worth it here. Check that the bassinet is approved for sleeping outdoors.",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 14:13",
@@ -473,7 +473,7 @@
       "target": null,
       "bought": false,
       "notes": "Wool or down for Norwegian winter",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 14:35",
@@ -914,7 +914,7 @@
       "target": null,
       "bought": false,
       "notes": "",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 14:23",
@@ -1852,6 +1852,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Stokke Sleepi Mini V3 laken, flowerecru"
+        },
+        {
+          "date": "2026-12-23 13:29",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Stokke Sleepi Mini V3 laken, flowerecru"
         }
       ]
     },
@@ -1880,7 +1886,7 @@
       "target": null,
       "bought": false,
       "notes": "For the first months - stop once baby starts trying to roll",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 15:33",
@@ -2718,6 +2724,12 @@
           "price": 699.0,
           "shop": "easygrowofnorway.com",
           "product": "Easygrow Swaddle Baby Bag 0–6 Months – Safe & Soothing Sleep"
+        },
+        {
+          "date": "2026-12-23 13:29",
+          "price": 699.0,
+          "shop": "easygrowofnorway.com",
+          "product": "Easygrow Swaddle Baby Bag 0–6 Months – Safe & Soothing Sleep"
         }
       ]
     },
@@ -2732,7 +2744,7 @@
       "target": null,
       "bought": false,
       "notes": "Breathing rate + sleep tracking (SenseIQ) and separate parent screen. Buy A or B, not both.",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 15:50",
@@ -3149,7 +3161,7 @@
       "target": null,
       "bought": false,
       "notes": "Phone is the screen, soothing sounds, no breathing tracking. Buy A or B, not both.",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 15:50",
@@ -3566,7 +3578,7 @@
       "target": null,
       "bought": false,
       "notes": "Leander Matty 50x70 - check it fits the top of your dresser",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 15:57",
@@ -3977,7 +3989,7 @@
       "target": null,
       "bought": false,
       "notes": "Leander Topper for the Matty - one on the mat, one in the wash",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 16:05",
@@ -4382,7 +4394,7 @@
       "target": null,
       "bought": false,
       "notes": "Done by Deer foldable changing mat - for changes away from home",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 17:14",
@@ -4779,7 +4791,7 @@
       "target": null,
       "bought": false,
       "notes": "Angelcare diaper bin (white) - needs Angelcare refill bags",
-      "error": null,
+      "error": "the shop answered HTTP 404 (page not found - check the link)",
       "history": [
         {
           "date": "2026-10-30 17:07",
@@ -5485,6 +5497,12 @@
           "price": 119.0,
           "shop": "farmasiet.no",
           "product": "Dr. Greve Pharma Baby Sinksalve, 50 ml"
+        },
+        {
+          "date": "2026-12-23 13:29",
+          "price": 119.0,
+          "shop": "farmasiet.no",
+          "product": "Dr. Greve Pharma Baby Sinksalve, 50 ml"
         }
       ]
     },
@@ -5499,7 +5517,7 @@
       "target": null,
       "bought": false,
       "notes": "Stokke Flexi Bath - free-standing, folds flat",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 16:22",
@@ -5898,7 +5916,7 @@
       "target": null,
       "bought": false,
       "notes": "Stokke Flexi Bath Newborn Support - for the first months",
-      "error": null,
+      "error": "the shop answered HTTP 403 (it blocks automatic price checks)",
       "history": [
         {
           "date": "2026-10-30 16:22",
@@ -6704,6 +6722,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Trimmy elektrisk negleklipper, sagegreen"
+        },
+        {
+          "date": "2026-12-23 13:29",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Trimmy elektrisk negleklipper, sagegreen"
         }
       ]
     },
@@ -7119,6 +7143,12 @@
           "price": 329.0,
           "shop": "jollyroom.no",
           "product": "Philips Avent SCF430/01 Brystpumpe Manuell"
+        },
+        {
+          "date": "2026-12-23 13:29",
+          "price": 329.0,
+          "shop": "jollyroom.no",
+          "product": "Philips Avent SCF430/01 Brystpumpe Manuell"
         }
       ]
     },
@@ -7506,6 +7536,12 @@
           "price": 2199.0,
           "shop": "philips.no",
           "product": "Avent Hands-free Enkel elektrisk brystpumpe"
+        },
+        {
+          "date": "2026-12-23 13:29",
+          "price": 2199.0,
+          "shop": "philips.no",
+          "product": "Avent Hands-free Enkel elektrisk brystpumpe"
         }
       ]
     },
@@ -7850,6 +7886,12 @@
         },
         {
           "date": "2026-12-22 13:49",
+          "price": 699.0,
+          "shop": "lysterapi.no",
+          "product": "Lysro™ Ammelampe"
+        },
+        {
+          "date": "2026-12-23 13:29",
           "price": 699.0,
           "shop": "lysterapi.no",
           "product": "Lysro™ Ammelampe"
