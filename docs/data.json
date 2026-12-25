@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 13:37",
+  "updated": "2026-12-25 13:23",
   "checked": 20,
   "ok": 7,
   "items": [
@@ -1864,6 +1864,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Stokke Sleepi Mini V3 laken, flowerecru"
+        },
+        {
+          "date": "2026-12-25 13:23",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Stokke Sleepi Mini V3 laken, flowerecru"
         }
       ]
     },
@@ -2739,6 +2745,12 @@
         },
         {
           "date": "2026-12-24 13:37",
+          "price": 699.0,
+          "shop": "easygrowofnorway.com",
+          "product": "Easygrow Swaddle Baby Bag 0–6 Months – Safe & Soothing Sleep"
+        },
+        {
+          "date": "2026-12-25 13:23",
           "price": 699.0,
           "shop": "easygrowofnorway.com",
           "product": "Easygrow Swaddle Baby Bag 0–6 Months – Safe & Soothing Sleep"
@@ -5521,6 +5533,12 @@
           "price": 119.0,
           "shop": "farmasiet.no",
           "product": "Dr. Greve Pharma Baby Sinksalve, 50 ml"
+        },
+        {
+          "date": "2026-12-25 13:23",
+          "price": 119.0,
+          "shop": "farmasiet.no",
+          "product": "Dr. Greve Pharma Baby Sinksalve, 50 ml"
         }
       ]
     },
@@ -6752,6 +6770,12 @@
           "price": 299.0,
           "shop": "barnashus.no",
           "product": "Trimmy elektrisk negleklipper, sagegreen"
+        },
+        {
+          "date": "2026-12-25 13:23",
+          "price": 299.0,
+          "shop": "barnashus.no",
+          "product": "Trimmy elektrisk negleklipper, sagegreen"
         }
       ]
     },
@@ -7179,6 +7203,12 @@
           "price": 329.0,
           "shop": "jollyroom.no",
           "product": "Philips Avent SCF430/01 Brystpumpe Manuell"
+        },
+        {
+          "date": "2026-12-25 13:23",
+          "price": 329.0,
+          "shop": "jollyroom.no",
+          "product": "Philips Avent SCF430/01 Brystpumpe Manuell"
         }
       ]
     },
@@ -7578,6 +7608,12 @@
           "price": 2199.0,
           "shop": "philips.no",
           "product": "Avent Hands-free Enkel elektrisk brystpumpe"
+        },
+        {
+          "date": "2026-12-25 13:23",
+          "price": 2199.0,
+          "shop": "philips.no",
+          "product": "Avent Hands-free Enkel elektrisk brystpumpe"
         }
       ]
     },
@@ -7934,6 +7970,12 @@
         },
         {
           "date": "2026-12-24 13:37",
+          "price": 699.0,
+          "shop": "lysterapi.no",
+          "product": "Lysro™ Ammelampe"
+        },
+        {
+          "date": "2026-12-25 13:23",
           "price": 699.0,
           "shop": "lysterapi.no",
           "product": "Lysro™ Ammelampe"
